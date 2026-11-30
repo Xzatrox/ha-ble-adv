@@ -20,6 +20,7 @@ from .zhimei import CODECS as ZHIMEI_CODECS
 _PHONE_APPS_BASE = {
     "Fan Lamp Pro": ["fanlamp_pro_v3", "fanlamp_pro_v2", "fanlamp_pro_v1"],
     "Lamp Smart Pro": ["lampsmart_pro_v3", "lampsmart_pro_v2", "lampsmart_pro_v1"],
+    "Lamp Smart Pro Remote (0x5561)": ["lampsmart_pro_v1/r2"],
     "Zhi Jia": ["zhijia_v2", "zhijia_v1", "zhijia_v0"],
     "Zhi Guang": ["zhiguang_v2", "zhiguang_v1", "zhiguang_v0"],
     "Zhi Guang 2": ["zhiguang2_v2"],
