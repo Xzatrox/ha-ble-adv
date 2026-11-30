@@ -67,6 +67,8 @@ class TestDyn(_TestEncoderBaseParams):
         ("lampsmart_pro_v3/s2_1", 0x03, "F0.08.20.82.FD.02.93.5C.89.FD.9B.F1.D8.DF.08.52.B2.EA.71.77.D7.69.3F.57.DE.AD"),
         ("lampsmart_pro_v1/r1", 0xFF, "62.55.18.87.52.B6.5F.2B.5E.00.FC.31.51.CC.3D.95.8F.29.CB.56.BA.C8.1A.E1.6C.73.7E.60.57"),  # PAIR
         ("lampsmart_pro_v1/r1", 0xFF, "62.55.18.87.52.B6.5F.2B.5E.00.FC.31.51.50.3D.95.08.24.CB.3B.FC.AE.7C.88.0A.CB.89.60.57"),  # Light Toogle
+        ("lampsmart_pro_v1/r2", 0xFF, "61.55.18.87.52.B6.5F.2B.5E.00.FC.31.51.CC.EC.58.5E.24.4A.3E.7A.F7.25.8E.53.5C.BB.60.57"),  # PAIR
+        ("lampsmart_pro_v1/r2", 0xFF, "61.55.18.87.52.B6.5F.2B.5E.00.FC.31.51.D0.EC.98.08.24.CB.6A.FC.EE.3C.BA.4A.18.CB.60.57"),  # Light ON
         ("lampsmart_pro_v3/r1", 0x16, "F0.08.10.00.EA.44.8A.9E.16.71.9D.AB.3F.D0.3A.70.1E.AB.BB.7F.86.41.8D.BE.E9.57"),
         ("remote_v1", 0xFF, "56.55.18.87.52.B6.5F.2B.5E.00.FC.31.51.50.50.9A.08.24.0A.EC.FC.A9.7B.8E.0D.4A.67.60.57"),
         ("remote_v1", 0xFF, "56.55.18.87.52.B6.5F.2B.5E.00.FC.31.51.54.50.9A.08.24.0A.96.FC.F5.27.DB.51.D3.43.60.57"),

@@ -469,6 +469,7 @@ LSCODECS = [
     FanLampEncoderV2(0x0100).id(LSV2, None, [True, [0x30, 0x80, 0x00]]).ble(0x19, 0x03).add_translators(TRANS_FANLAMP_V2),
     # LampSmart remotes
     FanLampEncoderV1(0x00, False, True).id(LSV1, "r1").forced_crc2(0x9372).header([0x62, 0x55, 0x18, 0x87, 0x52]).ble(None, 0xFF).add_translators(TRANS_FANLAMP_V1),
+    FanLampEncoderV1(0x81, True, True).id(LSV1, "r2").forced_crc2(0x9372).header([0x61, 0x55, 0x18, 0x87, 0x52]).ble(None, 0xFF).add_translators(TRANS_FANLAMP_VR1),
     FanLampEncoderV1aa(0x81, True, True).fid("other_v1b", LSV1).header([0xF9, 0x08]).ble(0x02, 0x16).add_translators(TRANS_FANLAMP_VR1),
     FanLampEncoderV1(0x81, True, True).fid("other_v1a", LSV1).header([0x77, 0xF8]).ble(0x02, 0x03).add_translators(TRANS_FANLAMP_VR1),
     FanLampEncoderV2(0x0100).id(LSV2, "r", [True, [0x30, 0x80, 0x00]]).ble(0x02, 0x16).add_translators(TRANS_FANLAMP_VR2),
