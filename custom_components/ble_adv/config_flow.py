@@ -923,7 +923,7 @@ class BleAdvConfigFlow(ConfigFlow, domain=DOMAIN):
                     selector.NumberSelectorConfig(step=10, min=10, max=150, mode=selector.NumberSelectorMode.BOX)
                 ),
                 vol.Optional(CONF_REPEATS, default=def_tech[CONF_REPEATS]): selector.NumberSelector(
-                    selector.NumberSelectorConfig(step=1, min=1, max=20, mode=selector.NumberSelectorMode.BOX)
+                    selector.NumberSelectorConfig(step=1, min=1, max=200, mode=selector.NumberSelectorMode.BOX)
                 ),
             }
         )

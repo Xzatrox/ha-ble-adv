@@ -64,7 +64,7 @@ INJECT_RAW_SCHEMA = vol.Schema(
         vol.Required(CONF_ADAPTER_ID): str,
         vol.Required(CONF_RAW): str,
         vol.Optional(CONF_INTERVAL, default=20): NumberSelector(NumberSelectorConfig(min=10, max=150)),
-        vol.Optional(CONF_REPEAT, default=3): NumberSelector(NumberSelectorConfig(min=1, max=20)),
+        vol.Optional(CONF_REPEAT, default=3): NumberSelector(NumberSelectorConfig(min=1, max=200)),
         vol.Optional(CONF_DEVICE_QUEUE, default="device"): str,
         vol.Optional(CONF_DURATION, default=800): NumberSelector(NumberSelectorConfig(min=100, max=2000)),
     }

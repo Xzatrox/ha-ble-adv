@@ -64,8 +64,10 @@ class BleAdvEsphomeService:
 class BleAdvEsphomeAdapterV2(BleAdvAdapter):
     """ESPHome BT Adapter with discovery based on text_sensor name entity."""
 
+    MAX_ADV_WAIT: float = 5.0
+
     def __init__(self, manager: BleAdvEspBtManager, adapter_name: str, device_name: str, mac: str) -> None:
-        super().__init__(adapter_name, mac, self._on_error, 100)
+        super().__init__(adapter_name, mac, self._on_error, 2500)
         self.manager: BleAdvEspBtManager = manager
         self._adv_svc: BleAdvEsphomeService = BleAdvEsphomeService(manager.hass, device_name, CONF_ADV_SVCS)
         self._setup_svc: BleAdvEsphomeService = BleAdvEsphomeService(manager.hass, device_name, CONF_SETUP_SVCS)
